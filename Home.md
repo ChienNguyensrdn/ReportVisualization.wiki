@@ -12,3 +12,5 @@
 ![Job Time line](https://github.com/ChienNguyensrdn/ReportVisualization/blob/main/jobTimeline.png)
 
 _Nhu cầu tuyển dụng trong thời gian gần đây đang  giảm rất lớn, có thể do dịch bệnh đã ảnh hưởng đến nhu cầu tuyển dụng._
+
+![Nhu cầu công việc giữa các vùng ](https://github.com/ChienNguyensrdn/ReportVisualization/blob/main/Figure_1.png)
